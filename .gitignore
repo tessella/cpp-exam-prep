@@ -1,0 +1,12 @@
+# Compiled binaries / objects
+*.o
+*.out
+*.exe
+a.out
+build/
+solutions/**/*.dSYM/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
